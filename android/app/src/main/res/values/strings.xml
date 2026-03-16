@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Six Jars</string>
+    <string name="title_activity_main">Six Jars</string>
+    <string name="package_name">com.shoonya.sixjars</string>
+    <string name="custom_url_scheme">com.shoonya.sixjars</string>
+</resources>
